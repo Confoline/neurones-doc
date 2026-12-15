@@ -90,6 +90,10 @@ Le script ne casse jamais la page : si Neurons est injoignable, si le site n'est
 
 ### Servir le script depuis votre propre domaine {#own-domain}
 
+{{< callout >}}
+Pour que **tous** les appels du navigateur restent sur votre domaine — télémétrie comprise, relayée par votre propre collecteur OpenTelemetry avec le jeton d'ingestion — voir [RUM navigateur — mode proxy](../browser-rum-proxy/).
+{{< /callout >}}
+
 Optionnel. Servir le script via votre propre site évite les bloqueurs de publicité et laisse votre Content Security Policy inchangée :
 
 1. Sur votre serveur web ou reverse proxy, relayer toutes les requêtes sous `/neurons-rum/` vers `<NEURONS_ADDRESS>/`.

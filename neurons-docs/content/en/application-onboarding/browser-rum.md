@@ -90,6 +90,10 @@ The script never breaks the page: if Neurons cannot be reached, if the site is n
 
 ### Serve the script from your own domain {#own-domain}
 
+{{< callout >}}
+To keep **every** browser call on your own domain — telemetry included, relayed through your own OpenTelemetry Collector with the ingestion token — see [Browser RUM — proxy mode](../browser-rum-proxy/).
+{{< /callout >}}
+
 Optional. Serving the script through your own site avoids ad-blockers and keeps your Content Security Policy unchanged:
 
 1. On your web server or reverse proxy, forward every request under `/neurons-rum/` to `<NEURONS_ADDRESS>/`.
